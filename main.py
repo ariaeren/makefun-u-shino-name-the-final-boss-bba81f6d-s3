@@ -3,12 +3,19 @@
 import os
 
 # Judge-rubric pick + collision screening (see /var/mf-agents/research/<slug>.md):
-# 3 words, within the judge's 1-3 word rule; finality inside ("Last"); scale +
-# menace via the last-light image; plain-word freshness (no fantasy-part blend);
-# 15 bytes for the tie-break. Rejected as colliding: The Unmaker (Doom/WoW),
-# The Unmaking (FFXIV), Godsgrave (novel), Eschaton (Sundered), The Last Guest
-# (Steam title), Nigredo, Zaumat/Vaskar bare (no finality).
-NAME = "The Last Sunrise"
+# PIVOT 1: "The Last Sunrise" (16 B) is a 2026 Amazon MGM film + Anna Todd 2025
+# novel -> fails the judge's orig. clause; pivot 2: coined blends ("Vaskar the
+# Last") are weak per judge criterion 5 (fresh, NOT a blend of familiar fantasy
+# name parts). Final pick: "End Incarnate" - plain-English inversion of the
+# "evil incarnate" idiom, 2 words, 13 B (tie-break gain), entity-shaped (the
+# END made flesh: scale + menace without explaining itself), percussive
+# phonetics (END/d, CAR/k-r, hard codas), zero notable-title collisions on
+# exact-phrase screens (film/Steam/Goodreads/IMDb/metal-archives/wikis).
+# Killed this round: The Last Ember (NYT novel + Steam), The Empty Throne
+# (Cornwell + One Piece), The Wolf Hour (Wikipedia film), God of Endings
+# (novel), The Dead Sun (LoK), The Last Leviathan (Steam), God of Dusk (no
+# finality signal).
+NAME = "End Incarnate"
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
