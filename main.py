@@ -15,7 +15,7 @@ import os
 # (Cornwell + One Piece), The Wolf Hour (Wikipedia film), God of Endings
 # (novel), The Dead Sun (LoK), The Last Leviathan (Steam), God of Dusk (no
 # finality signal).
-NAME = "End Incarnate"
+NAME = "END INCARNATE"
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
